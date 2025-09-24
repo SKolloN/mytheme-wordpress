@@ -1,0 +1,31 @@
+:root {
+    /* Шрифт */
+    --font-main: "Inter", sans-serif;
+
+
+    /* Размеры и стили шрифтов */
+    --font-size-h1: 64px;
+    --font-size-h2: 32px;
+    --font-size-p: 16px;
+
+    --font-weihty-h1: 800;
+    --font-weight-btn: 600;
+
+
+    /* Цвета*/
+    /* Основной цвет текста/объектов*/
+    --color-primary: #222;
+    /* Цвет второстепенного текста */
+    --color-text-muted: #444;
+    /* Цвет фона кнопок/hover*/
+    --color-background: #F0F0F0;
+    /* Цвет акцентов кнопок/hover*/
+    --color-accent: #FF7F00;
+    --color-background-secondary: #0000000A;
+    /* Отступы кнопок и радиус*/
+    --margin-header-main: 0 16px;
+    --padding-btn: 8px 12px;
+    --border-radius-btn: 32px;
+    --border-radius-main: 16px;
+
+}
